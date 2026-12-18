@@ -1,0 +1,16 @@
+{
+  "name": "veriledger-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "VeriLedger AI - KYC/AML Document Verification, Risk Scoring & Compliance Platform",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "start:server": "npm --prefix server start",
+    "build:client": "npm --prefix client run build",
+    "lint:client": "npm --prefix client run lint",
+    "db:push": "npm --prefix server exec drizzle-kit push",
+    "db:migrate": "npm --prefix server exec drizzle-kit migrate"
+  }
+}

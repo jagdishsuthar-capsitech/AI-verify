@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: var(--app-bg);
+  color: var(--app-text);
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+/* Dark Theme */
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --app-bg: #020617;
+  --app-surface: #0f172a;
+  --app-card: #1e293b;
+  --app-text: #f8fafc;
+  --app-muted: #94a3b8;
+  --app-border: #334155;
+}
+
+/* Light Theme */
+[data-theme="light"] {
+  color-scheme: light;
+
+  --app-bg: #f8fafc;
+  --app-surface: #ffffff;
+  --app-card: #f1f5f9;
+  --app-text: #0f172a;
+  --app-muted: #64748b;
+  --app-border: #e2e8f0;
+}
